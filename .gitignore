@@ -1,6 +1,9 @@
 # Docker
 docker-compose.override.yml
 *.log
+docker-data/
+*.tar
+*.tar.gz
 
 # PHP
 vendor/
@@ -9,6 +12,8 @@ composer.lock
 # Smarty кэш
 templates/cache/*
 templates/compile/*
+!templates/cache/.gitkeep
+!templates/compile/.gitkeep
 
 # Системные файлы
 .DS_Store
@@ -16,10 +21,13 @@ Thumbs.db
 
 # Environment
 .env
+.env.local
+.env.*.local
 
 # Logs
 logs/
 *.log
+php_errors.log
 
 # IDE
 .idea/
@@ -30,4 +38,40 @@ logs/
 # Временные файлы
 tmp/
 
-public/composer.json
+# ========== НОВЫЕ ДОБАВЛЕНИЯ ==========
+
+# PHP сессии и кэш
+sess_*
+*.sess
+.phpunit.result.cache
+/.phpunit.cache
+
+# Сгенерированные файлы
+/build/
+/coverage/
+
+# Загрузки пользователей
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Seed данные (генерируемые)
+# seed/data/*.json
+!seed/data/.gitkeep
+
+# Базы данных
+*.sql
+*.dump
+backup/
+
+# Операционная система
+*.pid
+*.seed
+*.pid.lock
+
+# Node.js (на будущее)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock

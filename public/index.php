@@ -1,11 +1,24 @@
 <?php
-echo "<h1>Тест подключения</h1>";
-echo "<p>PHP версия: " . phpversion() . "</p>";
+// Включаем вывод ошибок для отладки
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
 
-try {
-  
-  echo "Hello World XXX";
+require_once __DIR__ . '/../vendor/autoload.php';
 
-} catch (PDOException $e) {
-  echo "<p style='color:red;'>✗ Ошибка MySQL: " . $e->getMessage() . "</p>";
-}
+use App\Core\Router;
+
+// Создаем роутер и настраиваем маршруты
+$router = new Router();
+
+// Главная страница
+$router->add('/', 'HomeController@index');
+
+// Страница категории
+$router->add('/category/{id}', 'CategoryController@show');
+
+// Страница статьи
+$router->add('/article/{id}', 'ArticleController@show');
+
+// Обработка текущего запроса
+$uri = $_SERVER['REQUEST_URI'] ?? '/';
+$router->dispatch($uri);
