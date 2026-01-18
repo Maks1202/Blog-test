@@ -1,0 +1,122 @@
+[
+    {
+        "title": "Введение в PHP 8.2",
+        "description": "Новые возможности PHP 8.2",
+        "content": "PHP 8.2 принес множество улучшений...",
+        "image_path": "php8.jpg",
+        "created_at": "2024-01-10 10:00:00",
+        "categories": [1, 5]
+    },
+    {
+        "title": "Docker для начинающих",
+        "description": "Основы работы с контейнерами",
+        "content": "Docker позволяет упаковать приложение...",
+        "image_path": "docker.jpg",
+        "created_at": "2024-01-12 14:30:00",
+        "categories": [4]
+    },
+    {
+        "title": "Оптимизация SQL запросов",
+        "description": "Как ускорить работу MySQL",
+        "content": "Использование индексов, правильная структура...",
+        "image_path": "mysql.jpg",
+        "created_at": "2024-01-15 09:15:00",
+        "categories": [3]
+    },
+    {
+        "title": "JavaScript ES2023",
+        "description": "Новинки JavaScript",
+        "content": "ECMAScript 2023 принес несколько интересных...",
+        "image_path": "js.jpg",
+        "created_at": "2024-01-18 16:45:00",
+        "categories": [2]
+    },
+    {
+        "title": "Laravel vs Symfony",
+        "description": "Сравнение PHP фреймворков",
+        "content": "Оба фреймворка имеют свои преимущества...",
+        "image_path": "laravel-symfony.jpg",
+        "created_at": "2024-01-20 11:20:00",
+        "categories": [1, 5]
+    },
+    {
+        "title": "Основы Git",
+        "description": "Система контроля версий",
+        "content": "Git позволяет отслеживать изменения в коде...",
+        "image_path": "git.jpg",
+        "created_at": "2024-01-22 13:10:00",
+        "categories": [4]
+    },
+    {
+        "title": "REST API на чистом PHP",
+        "description": "Создание API без фреймворков",
+        "content": "В этой статье создадим простое REST API...",
+        "image_path": "api.jpg",
+        "created_at": "2024-01-25 15:30:00",
+        "categories": [1]
+    },
+    {
+        "title": "Виртуализация vs Контейнеризация",
+        "description": "Сравнение технологий",
+        "content": "В чем разница между Docker и виртуальными...",
+        "image_path": "vm-docker.jpg",
+        "created_at": "2024-01-28 10:45:00",
+        "categories": [4]
+    },
+    {
+        "title": "PostgreSQL особенности",
+        "description": "Чем отличается от MySQL",
+        "content": "PostgreSQL предлагает расширенные возможности...",
+        "image_path": "postgresql.jpg",
+        "created_at": "2024-01-30 12:00:00",
+        "categories": [3]
+    },
+    {
+        "title": "Vue.js 3 Composition API",
+        "description": "Новый подход во Vue.js",
+        "content": "Composition API предлагает более гибкий...",
+        "image_path": "vue.jpg",
+        "created_at": "2024-02-01 14:20:00",
+        "categories": [2, 5]
+    },
+    {
+        "title": "Автоматическое тестирование",
+        "description": "PHPUnit и Jest",
+        "content": "Как настроить автоматические тесты для...",
+        "image_path": "testing.jpg",
+        "created_at": "2024-02-03 09:30:00",
+        "categories": [1, 2]
+    },
+    {
+        "title": "Кэширование в MySQL",
+        "description": "Ускорение запросов",
+        "content": "Правильное использование кэша может значительно...",
+        "image_path": "cache.jpg",
+        "created_at": "2024-02-05 16:00:00",
+        "categories": [3]
+    },
+    {
+        "title": "Continuous Integration",
+        "description": "Настройка CI/CD",
+        "content": "GitHub Actions, GitLab CI, автоматизация...",
+        "image_path": "ci-cd.jpg",
+        "created_at": "2024-02-07 11:15:00",
+        "categories": [4]
+    },
+    {
+        "title": "Шаблонизаторы в PHP",
+        "description": "Smarty, Twig, Blade",
+        "content": "Сравнение популярных шаблонизаторов...",
+        "image_path": "templates.jpg",
+        "created_at": "2024-02-09 13:45:00",
+        "categories": [1]
+    },
+    {
+        "title": "TypeScript преимущества",
+        "description": "Почему стоит использовать TypeScript",
+        "content": "Статическая типизация, лучшая поддержка IDE...",
+        "image_path": "typescript.jpg",
+        "created_at": "2024-02-11 15:20:00",
+        "categories": [2]
+    }
+]

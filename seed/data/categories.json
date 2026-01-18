@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "PHP",
+        "description": "Все о PHP программировании"
+    },
+    {
+        "id": 2,
+        "name": "JavaScript",
+        "description": "Frontend и Node.js разработка"
+    },
+    {
+        "id": 3,
+        "name": "Базы данных",
+        "description": "MySQL, PostgreSQL, оптимизация запросов"
+    },
+    {
+        "id": 4,
+        "name": "DevOps",
+        "description": "Docker, CI/CD, развертывание"
+    },
+    {
+        "id": 5,
+        "name": "Фреймворки",
+        "description": "Laravel, Symfony, Vue.js"
+    }
+]

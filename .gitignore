@@ -29,3 +29,5 @@ logs/
 
 # Временные файлы
 tmp/
+
+public/composer.json
