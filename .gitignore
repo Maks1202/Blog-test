@@ -68,7 +68,12 @@ backup/
 *.seed
 *.pid.lock
 
-# Node.js (на будущее)
+# SASS/SCSS
+.sass-cache/
+*.css.map
+*.scss.map
+
+# Node.js
 node_modules/
 npm-debug.log*
 yarn-debug.log*
