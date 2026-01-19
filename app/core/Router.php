@@ -24,9 +24,6 @@ class Router
         }
         
         foreach ($this->routes as $pattern => $controllerAction) {
-        }
-        
-        foreach ($this->routes as $pattern => $controllerAction) {
             
             // Заменяем {id} на регулярное выражение
             $regexPattern = preg_replace('/\{(\w+)\}/', '(\d+)', $pattern);
@@ -38,8 +35,8 @@ class Router
                 array_shift($matches); // Убираем полное совпадение
                 
                 return $this->callController($controllerAction, $matches);
-            } else {
             }
+
         }
         
         // Если маршрут не найден
@@ -52,7 +49,6 @@ class Router
         
         list($controllerName, $method) = explode('@', $controllerAction);
         $controllerClass = "App\\Controllers\\" . $controllerName;
-        
         
         if (class_exists($controllerClass)) {
             $controller = new $controllerClass();

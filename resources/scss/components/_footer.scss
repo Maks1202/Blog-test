@@ -1,0 +1,14 @@
+footer {
+  overflow: auto;
+  background-color: $primary-color;
+  color: $f5-color;
+  padding: 80px 30px 30px 30px;
+  grid-row: 3;
+  
+  .copyright {
+    margin: 0;
+    line-height: normal;
+    padding: 0;
+  }
+  
+}

@@ -1,0 +1,14 @@
+header {
+  overflow: auto;
+  background-color: $primary-color;
+  color: $f5-color;
+  padding: 20px;
+  grid-row: 1;
+  
+  .title {
+    margin: 0;
+    line-height: normal;
+    padding: 0;
+  }
+  
+}
