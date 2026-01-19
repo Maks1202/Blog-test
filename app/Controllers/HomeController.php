@@ -11,21 +11,26 @@ class HomeController extends Controller
     public function index()
     {
         $categoryModel = new CategoryModel();
-        
+
         // Получаем категории с статьями
         $categories = $categoryModel->getAllWithArticles();
-        
+
         $articleModel = new ArticleModel();
-        // Популярные статьи для сайдбара
-        $popularArticles = $articleModel->getPopular(5);
+
+        // Для каждой категории получаем статьи
+        $categoriesWithArticles = [];
+        foreach ($categories as $category) {
+            $categoriesWithArticles[] = [
+                'category' => $category,
+                'articles' => $articleModel->getByCategoryId($category['id'], 3) // 3 статьи на категорию
+            ];
+        }
 
         $this->render('main.tpl', [
             'title' => 'Blogy',
             'page' => 'home',
-            'categories' => $categories,
-            'popularArticles' => $popularArticles,
-            'totalCategories' => count($categories),
-            'footer' => Array(
+            'categoriesWithArticles' => $categoriesWithArticles,
+            'footer' => array(
                 'dateY' => date('Y')
             )
         ]);
