@@ -79,7 +79,8 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 package-lock.json
-yarn.lockpublic/css/components/
+yarn.lock
+public/css/components/
 public/css/layout/
 public/css/utils/
 *.css.map
