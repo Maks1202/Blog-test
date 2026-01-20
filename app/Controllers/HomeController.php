@@ -22,7 +22,7 @@ class HomeController extends Controller
         foreach ($categories as $category) {
             $categoriesWithArticles[] = [
                 'category' => $category,
-                'articles' => $articleModel->getByCategoryId($category['id'], 3) // 3 статьи на категорию
+                'articles' => $categoryModel->getLatestArticles($category['id'], 3) // 3 статьи на категорию
             ];
         }
 

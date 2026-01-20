@@ -30,30 +30,6 @@ class ArticleModel
         return $stmt->fetch();
     }
 
-    // Получить все статьи по ID категории
-    public function getByCategoryId($categoryId, $limit = null, $offset = 0)
-    {
-        $query = "SELECT a.* FROM articles a
-              INNER JOIN article_category ac ON a.id = ac.article_id
-              WHERE ac.category_id = :category_id
-              ORDER BY a.created_at DESC";
-
-        if ($limit !== null) {
-            $query .= " LIMIT :limit OFFSET :offset";
-        }
-
-        $stmt = $this->db->prepare($query);
-
-        $params = ['category_id' => $categoryId];
-        if ($limit !== null) {
-            $params['limit'] = $limit;
-            $params['offset'] = $offset;
-        }
-
-        $stmt->execute($params);
-        return $stmt->fetchAll();
-    }
-
     // Увеличить счетчик просмотров
     public function incrementViews($id)
     {

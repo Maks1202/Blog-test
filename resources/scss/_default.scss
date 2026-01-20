@@ -32,10 +32,25 @@ body {
   padding: 0 !important;
 }
 
+.p0-20 {
+  padding: 0 20px !important;
+}
+
 .text-center {
   text-align: center !important;
 }
 
 .text-right {
   text-align: right !important;
+}
+
+.w-100{
+  width: 100% !important;
+}
+.max-w-100 {
+  max-width: 100% !important;
+}
+
+.border-r8{
+  border-radius: 8px;
 }

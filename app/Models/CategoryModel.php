@@ -76,11 +76,18 @@ class CategoryModel
     // Получить последние N статей категории
     public function getLatestArticles($categoryId, $limit = 3)
     {
-        $query = "SELECT a.* FROM articles a
-                  INNER JOIN article_category ac ON a.id = ac.article_id
-                  WHERE ac.category_id = :category_id
-                  ORDER BY a.created_at DESC
-                  LIMIT :limit";
+        $query = "SELECT 
+                a.*,
+                CASE 
+                    WHEN LENGTH(a.content) > 250 
+                    THEN CONCAT(LEFT(a.content, 247), '...')
+                    ELSE a.content
+                END AS short_content
+              FROM articles a
+              INNER JOIN article_category ac ON a.id = ac.article_id
+              WHERE ac.category_id = :category_id
+              ORDER BY a.created_at DESC
+              LIMIT :limit";
 
         $stmt = $this->db->prepare($query);
         $stmt->execute([

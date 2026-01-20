@@ -16,8 +16,16 @@
             
                 {foreach $category.articles as $article}
                     <div class="col-3">
-                        <p>{$article.image_path}</p>
-                        <p>{$article.title}</p>
+                        <p class="text-center"><img src="/uploads/{$article.image_path}" class="w-100 max-w-100 border-r8"/></p>
+                        <div class="p0-20">
+                            <h3>{$article.title}</h3>
+                            <p>{$article.created_at|date_format:"%b %e, %Y"}</p>
+                            <p>{$article.description}</p>
+                            <p>{$article.short_content}</p>
+                            <p>
+                                <a href="/article/{$article.id}">Continue Reading</a>
+                            </p>
+                        </div>
                     </div>
                 {/foreach}
 
